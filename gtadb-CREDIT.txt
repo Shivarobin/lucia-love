@@ -1,0 +1,9 @@
+The place positions in mods\LuciaLove\locations.txt come from:
+
+  "GTA VI Landmarks Data" by gtadb.org and contributors
+  https://map.gtadb.org
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Changes: reformatted, regions and categories added, only places with a position kept.
+The positions are community-placed and approximate.
